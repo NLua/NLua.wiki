@@ -3,7 +3,7 @@ _This page should be understood by a total noob. So only basics here. All text w
 ## Download and install
 _Propose development tools, e.g. Visual Studio. Propose directories etc._
 ## Necessary imports and other useful code lines
-_What lines of code are needed in order to get all subsequent exampels work? StdOut? charset? end more ..._
+_What lines of code are needed in order to get all subsequent exampels work? StdOut? charset? and more ..._
 ## How to ...
 _Links to example pages where all possible code structures in connection with NLua are covered._<br>
 * Run a Lua-script stored in memory or in a file.
