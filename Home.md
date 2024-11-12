@@ -25,6 +25,10 @@ Sometimes as Lua-C#. _--  Someone, please, point out differences!!_
 "A pure C# implementation of Lua 5.2 focus on compatibility with Unity3D."
 ### [tolua](https://github.com/topameng/tolua)
 Also tolua#. "it's goal is to be a powerful development environment for Unity."
+### [KeraLua](https://github.com/NLua/KeraLua)
+Another Lua package project intended for C#.
+### [KopiLua](https://github.com/NLua/KopiLua)
+"KopiLua is a legacy project and was replaced by [KeraLua](https://github.com/NLua/KeraLua), which is a 1:1 binding to Lua C API."
 
 
 
