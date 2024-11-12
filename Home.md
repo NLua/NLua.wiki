@@ -6,7 +6,7 @@
 # What is NLua?
 NLua is code package for programmers, which is to be included in another program to make this other program able to run scripted code. In this case the scripted code follows a syntax called Lua. E.g. to make a compiled program customizable, it might provide an option for its users to add or change the programs functionality by entering Lua-scripts. NLua may be used to add this type of functionality to a compiled program in the making.
 
-You may only add it to a program which you are able to compile. Thus, it can not change the behavior of an existing exe-file.
+You may only add it to a program which you are able to compile. Thus, it can not change the behavior of an existing exe-file. Nor does it make any sence on its own. You have to include it in another program.
 ## What is Lua?
 Over the last decade, Lua has grown to become the most widely used language for scripted modules in computer programs like games, calculators, media modifiers, simulators etc. The only other script language widely used among different platforms is Jacascript, which is primarily used with webpages and alike. This wiki is, however, not about Lua. ([More on Lua here](https://lua.org/)).
 
